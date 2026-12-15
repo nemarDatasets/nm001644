@@ -1,2 +1,4 @@
 1.0.0 2026-12-15
   - Converted all six-channel EMG trials from https://doi.org/10.5281/zenodo.8415066; omitted other modalities and participant descriptive tables.
+  - Completed source-backed acquisition and placement metadata, removed empty demographic columns, documented NeuralReport, and corrected sidecar durations to exact sample counts.
+  - Aligned channels.tsv units with source EMG(mV) columns and EDF header mV units; signal bytes unchanged.

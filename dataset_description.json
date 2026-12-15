@@ -29,6 +29,11 @@
       "Name": "MNE-BIDS",
       "Version": "0.20.0",
       "Description": "Six source EMG channels combined per trial; CSV millivolts converted to EDF with no signal preprocessing."
+    },
+    {
+      "Name": "edfio",
+      "Version": "0.4.18",
+      "Description": "EDF serialization using exact source sample counts without trailing padding."
     }
   ]
 }

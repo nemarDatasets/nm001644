@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
   "generated_at": "2026-12-15T02:27:01+00:00",
-  "dataset_id": "zenodo_8414510_bids",
+  "dataset_id": "nm001644",
   "dataset_title": "WSD4FEDSRM (Wearable sensor data for fatigue estimation during shoulder rotation movements)",
   "modality": "emg",
   "wrapper_class": "BidsEmg",
