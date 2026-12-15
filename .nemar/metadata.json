@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "WSD4FEDSRM (Wearable sensor data for fatigue estimation during shoulder rotation movements)",
+  "description": "This dataset is a BIDS conversion of the surface EMG subset of WSD4FEDSRM, which was collected to study fatigue during shoulder internal and external rotation. It contains six-channel EMG recordings from 34 participants, sampled at 1000 Hz from dominant-side shoulder and upper-body muscles. Recordings cover rotation tasks at three percentages of maximal voluntary isometric contraction (MVIC) force, plus MVIC tests, and are stored as EDF files without filtering or resampling. Of 2040 source EMG CSV files, 2034 were combined into 339 six-channel EDF recordings. The six files from one trial (participant 3, 40-50% internal rotation) are omitted because two contain extreme values that cannot be represented in EDF.",
+  "methods_description": "Surface EMG was recorded at 1000 Hz with a BTS Bioengineering FREEEMG 300 system. Pre-gelled 24 mm adhesive electrodes were placed on the dominant-side pectoralis major, anterior deltoid, infraspinatus, posterior deltoid, upper trapezius and latissimus dorsi. Participants performed internal and external shoulder rotation tasks at 30-40%, 40-50% and 50-60% of MVIC force, along with MVIC tests. Source CSV files (mV) were converted to EDF with no signal preprocessing.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Yasar, Merve Nur": {
       "orcid": "0000-0003-1334-4630",
@@ -43,6 +48,35 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "Muscle Fatigue",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D018763"
+    },
+    {
+      "term": "Shoulder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012782"
+    },
+    {
+      "term": "surface EMG"
+    },
+    {
+      "term": "wearable sensors"
+    },
+    {
+      "term": "shoulder rotation"
+    },
+    {
+      "term": "maximal voluntary isometric contraction"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.8415066",
@@ -65,16 +99,13 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "WSD4FEDSRM (Wearable sensor data for fatigue estimation during shoulder rotation movements)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
-    "185 MB (328 files)"
+    "186 MB (340 files)"
   ],
   "formats": [
     ".edf",
@@ -83,31 +114,5 @@
     ".md",
     ".tsv"
   ],
-  "description": "This dataset is a BIDS conversion of the surface electromyography (EMG) subset of WSD4FEDSRM, a wearable-sensor dataset for fatigue estimation during shoulder rotation movements. It contains six-channel EMG recordings from six dominant-side shoulder muscles of 34 participants. Recordings cover internal and external rotation tasks at three force ranges and maximal voluntary isometric contraction (MVIC) tests, stored as EDF with no filtering or resampling.",
-  "methods_description": "Surface EMG was recorded at 1000 Hz from six dominant-side muscles (anterior deltoid, posterior deltoid, infraspinatus, latissimus dorsi, pectoralis major, upper trapezius) during shoulder internal and external rotation at 30-40%, 40-50% and 50-60% of MVIC force, plus MVIC trials. Source CSV values in millivolts were combined per trial into six-channel EDF files without signal preprocessing.",
-  "keywords": [
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "Muscle Fatigue",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D018763"
-    },
-    {
-      "term": "shoulder"
-    },
-    {
-      "term": "shoulder rotation"
-    },
-    {
-      "term": "wearable sensors"
-    },
-    {
-      "term": "maximal voluntary isometric contraction"
-    }
-  ],
-  "source_hash": "1bcec9225cbfbd8d419b4216884fbfee627e269d1ecbc3e69d7f3d045a82b1b3"
+  "source_hash": "fda91282578ec62582089d659781a8156f031d85eafac93ec0d42598b728b2ac"
 }
