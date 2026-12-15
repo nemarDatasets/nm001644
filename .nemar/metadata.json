@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "WSD4FEDSRM (Wearable sensor data for fatigue estimation during shoulder rotation movements)",
-  "description": "This dataset is a BIDS conversion of the surface EMG subset of WSD4FEDSRM, which was collected to study fatigue during shoulder internal and external rotation. It contains six-channel EMG recordings from 34 participants, sampled at 1000 Hz from dominant-side shoulder and upper-body muscles. Recordings cover rotation tasks at three percentages of maximal voluntary isometric contraction (MVIC) force, plus MVIC tests, and are stored as EDF files without filtering or resampling. Of 2040 source EMG CSV files, 2034 were combined into 339 six-channel EDF recordings. The six files from one trial (participant 3, 40-50% internal rotation) are omitted because two contain extreme values that cannot be represented in EDF.",
-  "methods_description": "Surface EMG was recorded at 1000 Hz with a BTS Bioengineering FREEEMG 300 system. Pre-gelled 24 mm adhesive electrodes were placed on the dominant-side pectoralis major, anterior deltoid, infraspinatus, posterior deltoid, upper trapezius and latissimus dorsi. Participants performed internal and external shoulder rotation tasks at 30-40%, 40-50% and 50-60% of MVIC force, along with MVIC tests. Source CSV files (mV) were converted to EDF with no signal preprocessing.",
+  "description": "Surface electromyography (EMG) recordings from six dominant-side shoulder muscles in 34 participants performing fatiguing internal and external shoulder rotation tasks and maximal voluntary isometric contraction (MVIC) tests. This BIDS conversion contains the EMG-only subset of the WSD4FEDSRM wearable sensor dataset, stored as six-channel EDF recordings at 1000 Hz with no filtering or resampling. It supports research on muscle fatigue estimation using wearable sensors.",
+  "methods_description": "EMG was acquired with a BTS Bioengineering FREEEMG 300 system at 1000 Hz using pre-gelled 24 mm adhesive electrodes on the dominant-side pectoralis major, anterior deltoid, infraspinatus, posterior deltoid, upper trapezius and latissimus dorsi. Participants performed internal and external rotation tasks at 30-40%, 40-50% and 50-60% of MVIC force, plus MVIC trials. Source CSV files (mV) were combined per trial and converted to EDF without signal preprocessing.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -50,6 +50,9 @@
   },
   "keywords": [
     {
+      "term": "EMG"
+    },
+    {
       "term": "Electromyography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
@@ -60,12 +63,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D018763"
     },
     {
-      "term": "Shoulder",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012782"
-    },
-    {
-      "term": "surface EMG"
+      "term": "Shoulder"
     },
     {
       "term": "wearable sensors"
@@ -112,7 +110,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "fda91282578ec62582089d659781a8156f031d85eafac93ec0d42598b728b2ac"
+  "source_hash": "8ac81f731de61d40e8029d462547891dbfda6f3512fae3477ea7880bdc96ceea"
 }
