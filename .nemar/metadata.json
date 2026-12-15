@@ -1,0 +1,113 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Yasar, Merve Nur": {
+      "orcid": "0000-0003-1334-4630",
+      "affiliations": [
+        {
+          "name": "Dr"
+        }
+      ]
+    },
+    "Sica, Marco": {
+      "orcid": "0000-0003-4188-4482",
+      "affiliations": [
+        {
+          "name": "Mr"
+        }
+      ]
+    },
+    "O'Flynn, Brendan": {
+      "orcid": "0000-0002-5522-2597",
+      "affiliations": [
+        {
+          "name": "Dr"
+        }
+      ]
+    },
+    "Tedesco, Salvatore": {
+      "orcid": "0000-0002-7752-2240",
+      "affiliations": [
+        {
+          "name": "Dr"
+        }
+      ]
+    },
+    "Menolotto, Matteo": {
+      "orcid": "0000-0001-7688-3821",
+      "affiliations": [
+        {
+          "name": "Dr"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.8415066",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-024-03254-8",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001644",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001644",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "WSD4FEDSRM (Wearable sensor data for fatigue estimation during shoulder rotation movements)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "185 MB (328 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "This dataset is a BIDS conversion of the surface electromyography (EMG) subset of WSD4FEDSRM, a wearable-sensor dataset for fatigue estimation during shoulder rotation movements. It contains six-channel EMG recordings from six dominant-side shoulder muscles of 34 participants. Recordings cover internal and external rotation tasks at three force ranges and maximal voluntary isometric contraction (MVIC) tests, stored as EDF with no filtering or resampling.",
+  "methods_description": "Surface EMG was recorded at 1000 Hz from six dominant-side muscles (anterior deltoid, posterior deltoid, infraspinatus, latissimus dorsi, pectoralis major, upper trapezius) during shoulder internal and external rotation at 30-40%, 40-50% and 50-60% of MVIC force, plus MVIC trials. Source CSV values in millivolts were combined per trial into six-channel EDF files without signal preprocessing.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "Muscle Fatigue",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D018763"
+    },
+    {
+      "term": "shoulder"
+    },
+    {
+      "term": "shoulder rotation"
+    },
+    {
+      "term": "wearable sensors"
+    },
+    {
+      "term": "maximal voluntary isometric contraction"
+    }
+  ],
+  "source_hash": "1bcec9225cbfbd8d419b4216884fbfee627e269d1ecbc3e69d7f3d045a82b1b3"
+}
