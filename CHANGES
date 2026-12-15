@@ -1,0 +1,2 @@
+1.0.0 2026-12-15
+  - Converted all six-channel EMG trials from https://doi.org/10.5281/zenodo.8415066; omitted other modalities and participant descriptive tables.

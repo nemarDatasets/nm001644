@@ -1,0 +1,7 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+AntDeltoid	EMG	µV	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
+Infraspinatus	EMG	µV	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
+LatDorsi	EMG	µV	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
+PectMajor	EMG	µV	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
+PostDeltoid	EMG	µV	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
+UpperTrapezius	EMG	µV	0.0	500.0	ElectroMyoGram	1000.0	good	n/a

@@ -1,0 +1,34 @@
+{
+  "Name": "WSD4FEDSRM (Wearable sensor data for fatigue estimation during shoulder rotation movements)",
+  "BIDSVersion": "1.10.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Yasar, Merve Nur",
+    "Sica, Marco",
+    "O'Flynn, Brendan",
+    "Tedesco, Salvatore",
+    "Menolotto, Matteo"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.8415066",
+      "URL": "https://zenodo.org/records/8415066",
+      "Version": "First version"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-024-03254-8"
+  ],
+  "EthicsApprovals": [
+    "The study was approved by the Clinical Research Ethics Committee (CREC) of the Cork Teaching Hospitals at the University College Cork under Reference ECM 4 (p) 6/7/2021 & ECM 3 (ww) 09/08/2022 and adhered to ethical regulations."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "Description": "Six source EMG channels combined per trial; CSV millivolts converted to EDF with no signal preprocessing."
+    }
+  ]
+}
